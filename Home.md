@@ -51,3 +51,12 @@ tag_id references categories
 | name        | string    | not null, indexed              |
 | description | string    | not null                       |
 | parent_id   | integer   | not null, indexed, foreign_key |
+
+# tags
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null, indexed              |
+| category_id | integer   | not null, indexed, foreign_key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
