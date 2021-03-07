@@ -43,3 +43,11 @@ tag_id references categories
 | deck_id     | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+# categories
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null, indexed              |
+| description | string    | not null                       |
+| parent_id   | integer   | not null, indexed, foreign_key |
