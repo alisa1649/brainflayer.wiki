@@ -1,6 +1,6 @@
-Welcome to the Brainscape-Full-Stack wiki!
+## Welcome to the Brainscape-Full-Stack wiki!
 
-# users
+## users
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
