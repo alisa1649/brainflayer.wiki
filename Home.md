@@ -13,3 +13,16 @@
 | created_at      | datetime  | not null                  |
 | created_at      | datetime  | not null                  |
 ***
+
+
+# decks
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| tag_id      | integer   | not null, indexed, foreign_key |
+| title       | string    | not null, indexed              |
+| objective   | string    | optional                       |
+| author_id   | integer   | not null, indexed, foreign_key |
+| icon        | img_url   | optional                       |
+| created_at  | datetime  | not null                       |
+| created_at  | datetime  | not null                       |
