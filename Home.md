@@ -24,9 +24,9 @@
 | id          | integer   | not null, primary key          |
 | tag_id      | integer   | not null, indexed, foreign_key |
 | title       | string    | not null, indexed              |
-| objective   | string    |                       |
+| objective   | string    |                                |
 | author_id   | integer   | not null, indexed, foreign_key |
-| icon_url    | string    |                       |
+| icon_url    | string    |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -39,7 +39,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| title       | string    | not null              |
+| title       | string    | not null                       |
 | body        | string    | not null                       |
 | deck_id     | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
@@ -47,27 +47,15 @@
 
 * deck_id references decks 
 
-# categories
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| name        | string    | not null, indexed              |
-| description | string    | not null                       |
-| parent_id   | integer   | not null, indexed, foreign_key |
-
-* index on name
-* parent_id references categories
-
-
 # tags
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed              |
+| parent_id   | integer   | indexed, foreign_key           |
 | is_category | boolean   | not null              |
-| parent_id   | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * index on name
-* category_id references categories
+* parent_id references tags
