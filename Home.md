@@ -1,6 +1,8 @@
+
+***
 ## Welcome to the Brainscape-Full-Stack wiki!
 
-### users
+# users
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -10,3 +12,4 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | created_at      | datetime  | not null                  |
+***
