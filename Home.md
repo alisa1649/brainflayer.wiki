@@ -11,7 +11,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
-| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 ***
 
 
@@ -25,4 +25,15 @@
 | author_id   | integer   | not null, indexed, foreign_key |
 | icon        | img_url   | optional                       |
 | created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+# cards
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null, indexed              |
+| body        | string    | not null                       |
+| deck_id     | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
