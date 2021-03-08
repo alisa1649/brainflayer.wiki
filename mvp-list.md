@@ -7,6 +7,7 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 *   Users can sign up, sign in, log out
 *   Users can use a demo login to try the site
 *   Users can't use certain features without logging in
+*   Add User Auth , specifics
 
 
 ## Decks & Cards (03/--/2020) 
