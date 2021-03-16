@@ -8,19 +8,17 @@ GET "/" - StaticPagesController#root
 * PATCH /api/users/:id/
 
 ## Decks
-* GET /api/decks - returns relevant decks (filtered by data/params)
-* GET /api/decks/:id - returns deck
-* POST /api/decks - creates a deck
+* GET /api/decks - returns decks related to search terms
+* GET /api/decks/:id - returns a deck
+* POST /api/decks - create a deck
 * PATCH /api/decks/:id - edit a deck
 * DELETE /api/decks/:id - remove a deck
 
 ## Cards
-* // GET /api/cards - returns relevant cards (filtered by data/params)
-* GET /api/cards/:id - returns card
+
 * POST /api/cards - creates a cards
 * PATCH /api/cards/:id - edit a cards
 * DELETE /api/cards/:id - remove a cards
-
 
 
 ## Sessions
