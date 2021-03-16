@@ -1,38 +1,38 @@
-* /
-  * SplashPage
-  * Login (Modal)
-  * SignUp (Modal)
+## `/`
+>   * SplashPage
+>   * Login (Modal)
+>   * SignUp (Modal)
 
-* /dashboard/
-  * RedirectToFirstDeck
+## `/dashboard/`
+>   * RedirectToFirstDeck
 
-* /dashboard/:deckId
-  * DeckNav
-    * DeckNavItem
-  * DeckShow
-    * CardItem
-  * DeckNew (Modal)
-    * DeckForm
+## `/dashboard/:deckId`
+>   * DeckNav
+>     * DeckNavItem
+>   * DeckShow
+>     * CardItem
+>   * DeckNew (Modal)
+>     * DeckForm
 
-* /decks/:deckId/cards/edit
-  * MultiCardForm
+## `/decks/:deckId/cards/edit`
+>   * MultiCardForm
 
-* /decks/:deckId/cards/show
-  * CardShow
-    * CardFrontShow
-    * CardBackShow
+## `/decks/:deckId/cards/show`
+>   * CardShow
+>     * CardFrontShow
+>     * CardBackShow
 
-* /tags/index
-  * TagIndex
-    * TagIndexItem
+## `/tags/index`
+>   * TagIndex
+>     * TagIndexItem
 
-* /tags/:tagId/show
-  * DeckList
-    * DeckListItem
+## `/tags/:tagId/show`
+>   * DeckList
+>     * DeckListItem
 
-* /search
-  * SearchForm
+## `/search`
+>   * SearchForm
 
-* /search/:queryString
-  * DeckList
-    * DeckListItem
+## `/search/:queryString`
+>   * DeckList
+>     * DeckListItem
