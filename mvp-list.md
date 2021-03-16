@@ -23,4 +23,5 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 
 
 ## Search (03/--2020)
-*   Users can search for decks across the site, using words from the deck tag or the deck title
+*   Users can search for decks across the site
+*   The search query will use tags and titles to return related decks
