@@ -5,9 +5,9 @@ GET "/" - StaticPagesController#root
 ## Users
 * GET /api/users/:id/ - Display the user's show page
 * POST /api/users/ - Sign up a new user
-* PATCH /api/users/:id/
 
 ## Decks
+* GET /api/:user_id/decks - Shows all decks created by a given user (nested index)
 * GET /api/decks - returns decks related to search terms
 * GET /api/decks/:id - returns a deck
 * POST /api/decks - create a deck
