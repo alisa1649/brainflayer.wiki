@@ -1,20 +1,19 @@
 * /
-* NavBar
-* Splashpage
-* "------"
+  * NavBar
+  * Splashpage
 * /signup
-* SessionForm
+  * SessionForm
 * /signin
-* SessionForm
+  * SessionForm
 * /dashboard/userId
-* DeckIndex
+  * DeckIndex
 *     CardIndex
 * /decks/new
-*     DeckForm
+  *     DeckForm
 * /decks/show
-*     DeckShow
+  *     DeckShow
 * /decks/deckId/edit
-*     DeckForm
+  *     DeckForm
 *         CardForm
 
 
