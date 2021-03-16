@@ -7,14 +7,14 @@
   * SessionForm
 * /dashboard/userId
   * DeckIndex
-*     CardIndex
+    * CardIndex
 * /decks/new
-  *     DeckForm
+  * DeckForm
 * /decks/show
-  *     DeckShow
+  * DeckShow
 * /decks/deckId/edit
-  *     DeckForm
-*         CardForm
+  * DeckForm
+    * CardForm
 
 
 
