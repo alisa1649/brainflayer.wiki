@@ -1,26 +1,23 @@
 # HTML
-GET "/" - StaticPagesController#root
+`GET /` - `StaticPagesController#root`
 
 # API Endpoints 
-## Users
-* GET /api/users/:id/ - Display the user's show page
+### `users`
 * POST /api/users/ - Sign up a new user
 
-## Decks
-* GET /api/:user_id/decks - Shows all decks created by a given user (nested index)
-* GET /api/decks - returns decks related to search terms
-* GET /api/decks/:id - returns a deck
-* POST /api/decks - create a deck
-* PATCH /api/decks/:id - edit a deck
-* DELETE /api/decks/:id - remove a deck
 
-## Cards
-
-* POST /api/cards - creates a cards
-* PATCH /api/cards/:id - edit a cards
-* DELETE /api/cards/:id - remove a cards
-
-
-## Sessions
+### `session`
 * POST /api/session/ - Signs in user
 * DELETE /api/session/ - Signs out user
+
+### `decks`
+* GET /api/decks - Shows all decks created by the current user
+* GET /api/decks/:queryString - returns decks related to the given query string
+* POST /api/decks - create a deck
+* PATCH /api/decks/:id - edit a deck's name/tag/objective fields
+* DELETE /api/decks/:id - delete a deck
+
+### `cards`
+* POST /api/deck_id/cards - creates a card
+* PATCH /api/cards/deck_id/:id - edit a card
+* DELETE /api/cards/deck_id/:id - delete a card
