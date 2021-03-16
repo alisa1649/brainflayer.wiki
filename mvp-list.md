@@ -12,13 +12,11 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 
 ## Decks & Cards (03/--/2020) 
 *   Users can create, read, update and delete decks
-*   Users can create, read, update and delete cards
-*   Users can subscribe to a deck
 
 
-## Tags & Categories (03/--2020)
-*   Users can assign/reassign/unassign their decks to a tag
-*   Users can browse tags within categories, and decks within tags.
+## Tags (03/--2020)
+*   Users can assign and unassign their decks to a tag
+*   Users can browse tags and browse decks by the deck's tag
 
 
 ## Dashboard (03/--2020)
@@ -26,4 +24,4 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 
 
 ## Search (03/--2020)
-*   Users can search for decks across the site, using words from the deck category or the deck title
+*   Users can search for decks across the site, using words from the deck tag or the deck title
