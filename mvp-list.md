@@ -1,14 +1,13 @@
 BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flashcards and spaced repetition to help users master a broad range of topics.
 
 
-## Hosting on Heroku (03/18/2020)
+## Hosting on Heroku (03/16/2020)
 
-## New account creation, login, and guest/demo login (03/--/2020)
-*   Users can sign up, sign in, log out
+## New account creation, login, and guest/demo login (03/17/2020)
+*   Users can create an account to sign up
+*   Users can sign in and sign out 
 *   Users can use a demo login to try the site
-*   Users can't use certain features without logging in
-*   Add User Auth , specifics
-
+*   Users can't create/update/delete decks or create/update/delete cards unless signed in
 
 ## Decks & Cards (03/--/2020) 
 *   Users can create, read, update and delete decks
@@ -20,7 +19,7 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 
 
 ## Dashboard (03/--2020)
-*   Users will have a dashboard UI showing list of their decks
+*   Users will have a dashboard UI showing list of decks they have created 
 
 
 ## Search (03/--2020)
