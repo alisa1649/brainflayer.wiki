@@ -19,11 +19,11 @@
 
 ### `cards`
 * GET /api/:deck_id/cards - get list of cards for given deck 
-* POST /api/:deck_id/cards - creates a card
-* PATCH /api/cards/:deck_id/:id - edit a card
-* DELETE /api/cards/:deck_id/:id - delete a card
+* POST /api/deck/:deck_id/cards - creates a card
+* PATCH /api/cards/:id - edit a card
+* DELETE /api/cards/:id - delete a card
 
-### `tags`
+### `tags` **BONUS**
 * POST /api/tags - Create a new tag 
 * GET /api/tags - Get list of all tags (tags index)
 
