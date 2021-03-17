@@ -22,11 +22,11 @@
 >     * CardFrontShow
 >     * CardBackShow
 
-## `/tags/index`
+## `/tags`
 >   * TagIndex
 >     * TagIndexItem
 
-## `/tags/:tagId/show`
+## `/tags/:tagId`
 >   * DeckList
 >     * DeckListItem
 
