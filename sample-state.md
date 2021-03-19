@@ -14,6 +14,16 @@ entities: {
         authorId: 9
       }
     },
+    tags: {
+      1: {
+        id: 1,
+        name: "React"
+      },
+      2: {
+        id: 2,
+        name: "Redux"
+      }
+    },
     cards: {
       26: {
         id: 26,
@@ -46,7 +56,10 @@ entities: {
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    modal: true/false,
+    loginModalVisible: true/false,
+    signupModalVisible: true/false
+
   },
   errors: {
     login: ["Your email or password is incorrect"],
