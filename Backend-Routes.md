@@ -11,8 +11,9 @@
 * DELETE /api/session/ - Signs out user
 
 ### `decks`
+* GET /api/decks/:id - Returns a deck's information and all it's cards 
 * GET /api/decks - Shows all decks created by the current user
-* GET /api/decks/:queryString - returns decks related to the given query string
+* GET /api/decks/search - returns decks related to the given query string
 * POST /api/decks - create a deck
 * PATCH /api/decks/:id - edit a deck's name/tag/objective fields
 * DELETE /api/decks/:id - delete a deck
