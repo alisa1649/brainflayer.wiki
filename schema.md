@@ -14,6 +14,7 @@
 ***
 * index on email, unique: true
 * index on session_token, unique: true
+* Users can have many decks
 
 
 # decks
@@ -31,6 +32,8 @@
 * index on author_id, unique: true
 * tag_id references tags 
 * author_id references users
+* a deck belongs to one user
+* a deck belongs to one tag
 
 
 # cards
@@ -44,6 +47,7 @@
 | updated_at  | datetime  | not null                       |
 
 * deck_id references decks 
+* a card belongs to one deck
 
 # tags
 | column name | data type | details                        |
@@ -57,3 +61,4 @@
 
 * index on name
 * parent_id references tags
+* a tag can have many decks
