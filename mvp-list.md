@@ -10,7 +10,13 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 *   Users can't create/update/delete decks or create/update/delete cards unless signed in
 
 ## Decks & Cards (03/19/2020) 
-*   Users can create, read, update and delete decks
+*   Users can create new decks
+*   Users can create cards of the same topic that belong to the deck they've 
+    created
+*   Users can select one of their decks to study
+*   Studying a deck will display each of that deck's cards one by one
+*   Users can delete any of their decks, which will delete all cards belonging 
+    to that deck
 
 
 ## Tags (03/21/2020)
