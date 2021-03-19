@@ -6,11 +6,11 @@
 ## `/dashboard/`
 >   * RedirectToFirstDeck
 
-## `/dashboard/:deckId`
+## `/dashboard/deck/:deckId`
 >   * DeckNav
->     * DeckNavItem
->   * DeckShow
->     * CardItem
+>     * DeckNavItem (list of all the user's decks)
+>   * DeckShow (see deck info and list of cards)
+>     * CardItem 
 >   * DeckNew (Modal)
 >     * DeckForm
 
@@ -18,7 +18,7 @@
 >   * MultiCardForm
 
 ## `/decks/:deckId/cards/show`
->   * CardShow
+>   * CardShow (show single card at a time for study functionality)
 >     * CardFrontShow
 >     * CardBackShow
 
