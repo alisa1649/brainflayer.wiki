@@ -6,12 +6,14 @@ entities: {
         objective: "Learn how to use React",
         title: "React",
         authorId: 4
+        icon_url: "/assets/app_icons/atom.png"
       },
       2: {
         id: 2,
         objective: "Learn how to use Redux",
         title: "Redux",
         authorId: 9
+        icon_url: "/assets/app_icons/book.png"
       }
     },
     tags: {
@@ -44,22 +46,12 @@ entities: {
         body: "Managing the store of an application"
       }
     },
-    users: {
-      4: {
-        id: 4,
-        email: "codeflayer33@yahoo.com"       
-      },
-      9: {
-        id: 9,
-        email: "reactwarrior96@gmail.com"
-    }
   },
   ui: {
     loading: true/false,
     modal: true/false,
     loginModalVisible: true/false,
     signupModalVisible: true/false
-
   },
   errors: {
     login: ["Your email or password is incorrect"],
