@@ -15,13 +15,12 @@
 * GET /api/decks - Shows all decks created by the current user
 * GET /api/decks/search - returns decks related to the given query string
 * POST /api/decks - create a deck
-* PATCH /api/decks/:id - edit a deck's name/tag/objective fields
+* PATCH /api/decks/:id - edit a deck's name/tag fields
 * DELETE /api/decks/:id - delete a deck
 
 ### `cards`
 * GET /api/:deck_id/cards - get list of cards for given deck 
 * POST /api/deck/:deck_id/cards - creates a card
-* PATCH /api/cards/:id - edit a card
 * DELETE /api/cards/:id - delete a card
 
 ### `tags` **BONUS**
