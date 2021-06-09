@@ -7,7 +7,7 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 *   Users can create an account to sign up
 *   Users can sign in and sign out 
 *   Users can use a demo login to try the site
-*   Users can't create/update/delete decks or create/update/delete cards unless signed in
+*   Users can't create/update/delete decks or create/delete cards unless signed in
 
 ## Decks & Cards (03/19/2020) 
 *   Users can create new decks
@@ -30,4 +30,4 @@ BrainFlayer, a Brainscape clone, is an evidence-based study tool that uses flash
 
 ## Search (03/25/2020)
 *   Users can search for decks across the site
-*   The search query will use tag, titles or author to return related decks
+*   The search query will use tag, title or author to return related decks
