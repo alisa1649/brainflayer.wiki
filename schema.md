@@ -21,6 +21,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
+| tags        | string    | 
 | tag_id      | integer   | not null, indexed, foreign_key |
 | title       | string    | not null, indexed              |
 | objective   | string    |                                |
@@ -33,7 +34,6 @@
 * tag_id references tags 
 * author_id references users
 * a deck belongs to one user
-* a deck belongs to one tag
 
 
 # cards
@@ -59,6 +59,4 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on name
-* parent_id references tags
 * a tag can have many decks
